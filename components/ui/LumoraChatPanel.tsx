@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { LumoraProvider } from "@/services";
 
@@ -146,6 +147,12 @@ export default function LumoraChatPanel({ initialProvider = "auto" }: LumoraChat
 `OPENAI_API_KEY=sk-...\nCLAUDE_API_KEY=...\nGEMINI_API_KEY=...\nDEEPSEEK_API_KEY=...`
 }</pre>
             <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">Redémarrez le serveur après modification : <span className="font-semibold">npm run dev</span></p>
+            <p className="mt-3 text-xs">
+              <Link href="/docs/keys" className="inline-flex items-center gap-2 font-semibold text-amber-500 hover:underline">
+                Voir la documentation complète
+                <ArrowRight size={14} />
+              </Link>
+            </p>
           </div>
 
         {error ? (

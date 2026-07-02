@@ -1,0 +1,23 @@
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-slate-950 text-white">
+      <div className="container mx-auto px-6 py-20">
+
+        <h1 className="text-6xl font-bold">
+          LUMORA
+        </h1>
+
+        <p className="mt-4 text-xl text-slate-300">
+          Your Digital Opportunity Hub
+        </p>
+
+        <div className="mt-10">
+          <button className="bg-blue-600 px-6 py-3 rounded-lg">
+            Get Started
+          </button>
+        </div>
+
+      </div>
+    </main>
+  );
+}
